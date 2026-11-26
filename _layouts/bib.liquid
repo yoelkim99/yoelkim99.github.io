@@ -4,31 +4,19 @@
   <div class="col-auto abbr pr-2">
     {%- if entry.abbr -%}
       {% assign venue_key = entry.abbr | replace: '’', "'" | replace: '‘', "'" %}
-      {%- if site.data.venues[venue_key] -%}
-        {% assign venue_style = 'min-width: 96px; color: #111 !important; background-color: #e5e7eb !important;' %}
-        {% if site.data.venues[venue_key].color != blank %}
-          {% assign venue_style = 'min-width: 96px; background-color: '
-            | append: site.data.venues[venue_key].color
-            | append: ' !important; color: #fff !important; border-color: '
-            | append: site.data.venues[venue_key].color
-            | append: ' !important;'
-          %}
-        {%- endif -%}
-        <abbr
-          class="badge rounded"
-          style="{{ venue_style }}"
-        >
-          {% if site.data.venues[venue_key].url %}
-            <a href="{{ site.data.venues[venue_key].url }}" style="color: inherit !important;">{{ entry.abbr }}</a>
-          {% else %}
-            <span style="color: inherit !important;">{{- entry.abbr -}}</span>
-          {% endif %}
-        </abbr>
-      {% else %}
-        <abbr class="badge rounded" style="min-width: 96px; background-color: #e5e7eb !important; color: #111 !important;">
-          <span style="color: inherit !important;">{{ entry.abbr }}</span>
-        </abbr>
+      {% assign venue_url = site.data.venues[venue_key].url %}
+      {% assign badge_color = site.data.publication_colors[entry.pubtype] %}
+      {% assign badge_style = 'background-color: #e5e7eb !important; color: #111 !important;' %}
+      {% if badge_color %}
+        {% capture badge_style %}background-color: {{ badge_color }} !important; color: #fff !important; border-color: {{ badge_color }} !important;{% endcapture %}
       {% endif %}
+      <abbr class="badge rounded" style="min-width: 96px; {{ badge_style }}">
+        {% if venue_url %}
+          <a href="{{ venue_url }}" style="color: inherit !important;">{{ entry.abbr }}</a>
+        {% else %}
+          <span style="color: inherit !important;">{{ entry.abbr }}</span>
+        {% endif %}
+      </abbr>
     {% endif %}
     {% if site.enable_publication_thumbnails and entry.preview %}
       {% if entry.preview contains '://' %}
