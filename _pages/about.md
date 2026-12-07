@@ -22,6 +22,6 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 ---
 
-Yoel Kim is a Ph.D. candidate in Computer Science and Engineering at Kyungpook National University, South Korea, under the supervision of Prof. [Yunja Choi](https://sselab.knu.ac.kr/). His research combines formal methods and programming language techniques to address software engineering challenges in embedded systems. He is particularly interested in using execution traces and system logs to construct and refine abstractions for formal verification and specification mining.
+YOEL KIM received the B.S. and M.S. degrees in computer science and engineering from Kyungpook National University, Daegu, Republic of Korea, in 2021 and 2023, respectively. He is currently pursuing the Ph.D. degree in computer science and engineering with Kyungpook National University, under the supervision of Prof. [Yunja Choi](https://sselab.knu.ac.kr/). His research interests include software engineering, formal methods, model checking, program synthesis, and automata learning.
 
 More details are available on [LinkedIn](https://www.linkedin.com/in/%EC%9A%94%EC%97%98-%EA%B9%80-099a99189/?isSelfProfile=true&locale=en-US), [CV](/assets/pdf/CV.pdf), and [Google Scholar](https://scholar.google.com/citations?hl=en&user=QcT9uJsAAAAJ).
