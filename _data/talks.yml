@@ -22,6 +22,7 @@
   type: Doctoral Dissertation Defense
   date: "2026-11-30"
   location: Daegu, Korea
+  pdf: phd_defense.pdf
 
 - title: Active Learning of Symbolic Automata for Reactive Programs via Dynamic Symbolic Mapper
   type: Top Conference Session
