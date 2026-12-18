@@ -455,7 +455,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/%EC%9A%94%EC%97%98-%EA%B9%80-099a99189/?isSelfProfile=true&locale=en-US", "_blank");
+          window.open("https://www.linkedin.com/in/yoelkim99", "_blank");
         },
       },{
         id: 'social-scholar',
