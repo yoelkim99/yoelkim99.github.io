@@ -17,6 +17,7 @@
   url: https://www.kiise.or.kr/conference/KSC/2026/
   date: "2026-12-21"
   location: Gyeongju, Korea
+  pdf: KSC2026_AutoCL.pdf
 
 - title: Abstraction Synthesis for Property Discovery and Verification in Embedded Control Software
   type: Doctoral Dissertation Defense
